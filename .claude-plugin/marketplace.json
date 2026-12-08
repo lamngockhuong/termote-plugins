@@ -9,7 +9,7 @@
       "name": "termote",
       "description": "Coordinate the coding agents in your Termote panes from one Claude Code or Codex session: their status, a task for one of them, its answer, its dialogs, and a new agent. Needs Termote (https://termote.ohnice.app) running natively.",
       "source": "./plugins/termote",
-      "version": "2.43.0"
+      "version": "2.44.0"
     }
   ]
 }
